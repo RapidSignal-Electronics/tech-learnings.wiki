@@ -1,4 +1,6 @@
-Vertical Slice Architecture (VSA) integrates seamlessly with Agile because both emphasize **delivering working, valuable software in small, incremental units**. Here's how they complement each other:
+**Vertical Slice Architecture (VSA)** integrates seamlessly with **Agile **because both emphasize **delivering working, valuable software in small, incremental units**. 
+
+Here's how they complement each other:
 
 ---
 
